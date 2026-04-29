@@ -34,8 +34,9 @@
 ---
 
 <p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=camille-guillen&layout=compact&theme=dark"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=camille-guillen&show_icons=true&theme=dark"/>
+  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=camille-guillen&layout=compact&theme=dark"/>
+  &nbsp;&nbsp;
+  <img width="32%" src="https://github-readme-stats.vercel.app/api?username=camille-guillen&show_icons=true&theme=dark"/>
 </p>
 
 ---
